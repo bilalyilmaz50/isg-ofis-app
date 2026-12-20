@@ -1,0 +1,23 @@
+name: Yükleme anahtarı oluştur (tek seferlik)
+on: workflow_dispatch
+jobs:
+  key:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - name: Anahtarı üret
+        run: |
+          PASS=$(openssl rand -hex 12)
+          keytool -genkeypair -v -keystore upload.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass "$PASS" -keypass "$PASS" -dname "CN=ISG Ofis, O=ISG Ofis, C=TR"
+          base64 -w0 upload.jks > upload.jks.base64.txt
+          printf 'KEYSTORE_PASSWORD=%s\nKEY_PASSWORD=%s\nKEY_ALIAS=upload\n' "$PASS" "$PASS" > sifreler.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yukleme-anahtari
+          retention-days: 1
+          path: |
+            upload.jks
+            upload.jks.base64.txt
+            sifreler.txt

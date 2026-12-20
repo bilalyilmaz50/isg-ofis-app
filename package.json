@@ -1,0 +1,19 @@
+{
+  "name": "isg-ofis-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "İSG Ofis Android uygulaması (Capacitor)",
+  "dependencies": {
+    "@capacitor-community/admob": "^9.1.1",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/share": "^9.0.0",
+    "@capacitor/splash-screen": "^9.0.0",
+    "@capgo/capacitor-social-login": "^9.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}

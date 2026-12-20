@@ -1,0 +1,31 @@
+{
+  "appId": "com.isgofis.app",
+  "appName": "İSG Ofis",
+  "webDir": "www",
+  "server": {
+    "url": "https://isgofis.com.tr/giris/",
+    "allowNavigation": [
+      "isgofis.com.tr",
+      "*.isgofis.com.tr"
+    ],
+    "androidScheme": "https",
+    "errorPath": "offline.html"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#1d4ed8"
+    },
+    "SocialLogin": {
+      "providers": {
+        "google": true,
+        "facebook": false,
+        "apple": true,
+        "twitter": false
+      }
+    }
+  }
+}
