@@ -13,8 +13,8 @@ android {
     defaultConfig {
         applicationId "com.isgofis.app"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode (project.findProperty("VERSION_CODE") ?: "1").toInteger()
-        versionName (project.findProperty("VERSION_NAME") ?: "1.0.0")
+        versionCode = Integer.parseInt((project.findProperty("VERSION_CODE") ?: "1").toString())
+        versionName = (project.findProperty("VERSION_NAME") ?: "1.0.0").toString()
         manifestPlaceholders = [admobAppId: (project.findProperty("ADMOB_APP_ID") ?: "ca-app-pub-3940256099942544~3347511713")]
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
