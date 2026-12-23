@@ -19,7 +19,8 @@ Play'e yüklenecek dosya: **app-release.aab** (GitHub Actions üretir, imzalı).
 2. Uygulama kimliği `ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY` biçimindedir.
 3. GitHub → Settings → Secrets and variables → Actions → **Variables** sekmesi → **New repository variable**:
    `ADMOB_APP_ID` = bu kimlik (yoksa test kimliği kullanılır ve gerçek reklam gelmez).
-4. AdMob'da bir **Yerel gelişmiş (native)** veya **Banner** reklam birimi açın; reklam birimi kimliğini WordPress → İSG Portalı → Ayarlar & Duyuru → reklam alanındaki AdMob Android alanına girin.
+4. AdMob'da bir **Banner** reklam birimi açın. WordPress → İSG Portalı → Ayarlar & Duyuru → reklam bölümünde **AdMob Android uygulama kimliği** ve **banner birim kimliği** alanlarını doldurun. Yayına çıkmadan önce **AdMob test modu** kutusunu kapatın (açıkken test reklamları görünür, gelir olmaz).
+5. AdMob'da app-ads.txt: portal `https://isgofis.com.tr/app-ads.txt` adresini hazır sunar; AdMob → Uygulama → app-ads.txt doğrulamasını bu alan adıyla yapın.
 
 ## C) AAB'yi üret
 1. Actions → **Android derleme** → **Run workflow** (main).
