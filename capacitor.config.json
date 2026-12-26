@@ -3,7 +3,7 @@
   "appName": "İSG Ofis",
   "webDir": "www",
   "server": {
-    "url": "https://isgofis.com.tr/giris/",
+    "url": "https://isgofis.com.tr/",
     "allowNavigation": [
       "isgofis.com.tr",
       "*.isgofis.com.tr"
